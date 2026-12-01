@@ -6,9 +6,9 @@
     "./dom": "./src/dom.js"
   },
   "devDependencies": {
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "htmlhint": "^1.9.2",
     "jsdom": "^31.0.1",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
